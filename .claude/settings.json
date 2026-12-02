@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m yt_dlp:*)",
+      "Bash(pip install yt-dlp-ejs)"
+    ]
+  }
+}
